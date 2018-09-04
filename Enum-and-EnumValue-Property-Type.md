@@ -1,0 +1,1 @@
+Enum are properties that have specific list of key words that can be used as values. Those key words are all upper case and are marked as EnumValues. EnumValues can be just the key words or [[UndefObjects|Object-Property-Type]] with properties of their own.
