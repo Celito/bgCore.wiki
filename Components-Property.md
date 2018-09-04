@@ -2,10 +2,10 @@
 
 **Type**: \[[[ObjectList|Object-Property-Type]]]
 
-* TYPE: \[[[Enum|Enum-and-EnumValue-Property-Values]]] defines what type of components that is
-    * BOARD: \[[[EnumValue|Enum-and-EnumValue-Property-Values]]] a board where PIECES can be placed and moved
-        * FORMAT: \[[[Enum|Enum-and-EnumValue-Property-Values]]] defines the shape of the tiles in the board
-            * SQUARE: \[[[EnumValue|Enum-and-EnumValue-Property-Values]]] traditional square format with 4 sides (perspectives)
+* TYPE: \[[[Enum|Enum-and-EnumValue-Property-Type]]] defines what type of components that is
+    * BOARD: \[[[EnumValue|Enum-and-EnumValue-Property-Type]]] a board where PIECES can be placed and moved
+        * FORMAT: \[[[Enum|Enum-and-EnumValue-Property-Type]]] defines the shape of the tiles in the board
+            * SQUARE: \[[[EnumValue|Enum-and-EnumValue-Property-Type]]] traditional square format with 4 sides (perspectives)
                 * SIZE_X: [Integer(N)]
                 * SIZE_Y: [Integer(N)]
             * HEX: hexagonal board, for now this boards don't have a specific size and they grow on demand
