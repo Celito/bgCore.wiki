@@ -1,0 +1,1 @@
+Simple integer number that defines a property.
