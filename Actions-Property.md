@@ -12,7 +12,8 @@ List of actions that can be performed by a player each turn
         * PIECE_SELECTION_RESTRICTIONS: [UndefObjectList]
             * TYPE: [Enum]
                 * OWNED: [EnumValue] Only owned pieces in the TARGET board can be moved;
-                * KEEP_COHESION: [EnumValue] Defines that the player cannot move pieces that would break the cohesion of a group of pieces;
+                * KEEP_COHESION: [EnumValue] Defines that the player cannot select pieces that would break the cohesion of a group of pieces;
+                * TOP_OF_STACK: [EnumValue] When there is a piece stack only the top most piece can be selected;
             * REVERSE: [Bool] The resetriction is the reverse of its original intention;
     * PLACE_PIECE: [EnumValue]
         * PIECE_SET: [ObjectRef] The BOARD|PIECE_SET where the PIECE will be choose and used to be placed on the board;
