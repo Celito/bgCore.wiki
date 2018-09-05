@@ -9,7 +9,7 @@ List of actions that can be performed by a player each turn
         * ACTIONS
     * MOVE: [EnumValue]
         * TARGET: [ObjectRef] Target BOARD where the player can move pieces;
-        * MOVEMENT_RESTRICTIONS: [UndefObjectList]
+        * PIECE_SELECTION_RESTRICTIONS: [UndefObjectList]
             * TYPE: [Enum]
                 * OWNED: [EnumValue] Only owned pieces in the TARGET board can be moved;
                 * KEEP_COHESION: [EnumValue] Defines that the player cannot move pieces that would break the cohesion of a group of pieces;
